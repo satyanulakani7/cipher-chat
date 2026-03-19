@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: cipher-chat
+    runtime: node
+    rootDir: .
+    buildCommand: npm install --prefix server && npm install --prefix client && npm --prefix client run build
+    startCommand: node server/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: JWT_SECRET
+        generateValue: true          # Render auto-generates a secure random value
+      - key: CLIENT_URL
+        fromService:
+          name: cipher-chat
+          type: web
+          property: host
+    disk:
+      name: cipher-db
+      mountPath: /data
+      sizeGB: 1

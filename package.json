@@ -1,0 +1,16 @@
+{
+  "name": "cipher-chat",
+  "version": "1.0.0",
+  "description": "Secure real-time E2E encrypted chat — Render.com deployment root",
+  "private": true,
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "cd server && node server.js",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

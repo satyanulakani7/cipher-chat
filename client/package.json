@@ -1,0 +1,21 @@
+{
+  "name": "cipher-chat-client",
+  "version": "1.0.0",
+  "description": "Secure real-time chat client with browser-native E2E encryption",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "socket.io-client": "^4.7.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "esbuild": "^0.27.4",
+    "vite": "^8.0.0"
+  }
+}
